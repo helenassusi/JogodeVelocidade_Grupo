@@ -1,0 +1,57 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JogodeVelocidade.MainPage"
+             BackgroundColor="#1a0033">
+
+    <VerticalStackLayout Spacing="15" Padding="20">
+
+        <!-- Título -->
+        <Label Text="Mouse Toque"
+               FontSize="32"
+               HorizontalOptions="Center"
+               TextColor="White"/>
+
+        <!-- Desenvolvedores -->
+        <Label Text="HTMS - Helena, Thiago, Maria Fernanda e Sophia Carlino"
+               FontSize="12"
+               HorizontalOptions="Center"
+               TextColor="#b39ddb"/>
+
+        <!-- Pontuação -->
+        <Label x:Name="ScoreLabel"
+               Text="Pontuação: 0"
+               FontSize="20"
+               HorizontalOptions="Center"
+               TextColor="White"/>
+
+        <!-- Grid 4x4 -->
+        <Grid x:Name="GameGrid"
+              RowSpacing="10"
+              ColumnSpacing="10"
+              HorizontalOptions="Center"
+              VerticalOptions="Center">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+            </Grid.ColumnDefinitions>
+
+        </Grid>
+
+        <!-- Botão Reiniciar -->
+        <Button Text="Reiniciar"
+                Clicked="OnResetClicked"
+                BackgroundColor="#a020f0"
+                TextColor="White"/>
+
+    </VerticalStackLayout>
+</ContentPage>

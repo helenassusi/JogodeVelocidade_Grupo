@@ -1,0 +1,65 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Mac / Linux
+.DS_Store
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Android
+*.apk
+*.ap_
+*.aab
+
+# iOS
+*.ipa
+*.app
+
+# MAUI / Xamarin específicos
+*.mdb
+*.pdb
+*.cache
+*.dll
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Backup
+*.bak
+
+# Test results
+TestResults/
+
+# Publish
+publish/
+
+# Secrets / configs locais
+appsettings.Development.json
+secrets.json
+
+# Crash reports
+crashlytics-build.properties
+
+# Generated files
+*.g.cs
+*.g.i.cs
